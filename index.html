@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- viewport tag makes the page scale correctly on phones -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- meta description helps search engines understand the page -->
+    <meta name="description"
+        content="RetroRevive – Expert retro video game console repair, restoration, and modification. Bringing your childhood classics back to life.">
+    <title>RetroRevive | Home</title>
+    <!-- single external stylesheet keeps HTML and CSS separate -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- semantic header landmark used for branding and navigation -->
+    <header>
+        <!-- h1 is the top-level heading on every page (the site name) -->
+        <div class="logo">
+            <h1>Retro<span>Revive</span></h1>
+        </div>
+
+        <!-- hamburger button — three spans styled as bars by CSS; JS toggles the nav -->
+        <div class="menu-toggle" id="mobile-menu" role="button" aria-label="Toggle navigation menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+
+        <!-- nav uses ul/li for semantic link lists; class="active" highlights the current page -->
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- main wraps the page's unique content; assistive tech uses it to skip nav -->
+    <main>
+
+        <!-- hero section covers the full viewport height -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <!-- small badge pill above the heading -->
+                <span class="hero-tag">&#127918; Est. 2026 &bull; SergioSanchez Dev</span>
+
+                <!-- h2 here because h1 is already used by the logo -->
+                <h2>Bringing Your<br><span class="text-teal">Childhood Consoles</span><br>Back to Life</h2>
+                <p>Don't let your classic video games gather dust. We specialize in repairing, modding, and restoring
+                    retro hardware to its former glory.</p>
+
+                <!-- two CTA links styled as buttons; <a> is correct for navigation -->
+                <div>
+                    <a href="services.html" class="btn btn-primary">Our Services</a>
+                    <a href="contact.html" class="btn btn-secondary">Get a Quote</a>
+                </div>
+
+                <!-- external link opens in a new tab; rel="noopener" is a security best practice -->
+                <p class="hero-links">Learn about
+                    <a href="https://en.wikipedia.org/wiki/Electronic_waste" target="_blank" rel="noopener">reducing
+                        e-waste</a>
+                    in gaming.
+                </p>
+            </div>
+        </section>
+
+        <!-- stats section uses <article> because each stat is self-contained -->
+        <section class="stats-section">
+            <div class="stats-grid">
+                <article class="stat-item">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Consoles Restored</span>
+                </article>
+                <article class="stat-item">
+                    <span class="stat-number">10+</span>
+                    <span class="stat-label">Years Experience</span>
+                </article>
+                <article class="stat-item">
+                    <span class="stat-number">30+</span>
+                    <span class="stat-label">Console Models</span>
+                </article>
+                <article class="stat-item">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Client Satisfaction</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- aside holds supplementary content — here a YouTube video about retro gaming -->
+        <aside class="homepage-aside">
+            <blockquote class="retro-quote">
+                <!-- iframe wrapped in figure for semantic correctness; title is needed for accessibility -->
+                <figure class="video-embed">
+                    <iframe src="https://www.youtube.com/embed/NVMu6LJZU8s"
+        title="The Complete History of 1990s Video Game Consoles" width="560" height="315"
+                        allowfullscreen loading="lazy">
+                    </iframe>
+                    <figcaption>Why retro gaming is having a massive revival — watch the documentary.</figcaption>
+                </figure>
+            </blockquote>
+        </aside>
+
+    </main>
+
+    <!-- footer holds copyright and secondary links -->
+    <footer>
+        <p>&copy; 2026 RetroRevive. Built for SergioSanchez Dev. |
+            <a href="https://www.ifixit.com/" target="_blank" rel="noopener">iFixit Guides</a> |
+            <a href="https://retrogamecorps.com/" target="_blank" rel="noopener">Retro Game Corps</a>
+        </p>
+    </footer>
+
+    <!-- script at end of body so all DOM elements exist before JS runs -->
+    <script src="js/validation.js"></script>
+</body>
+
+</html>

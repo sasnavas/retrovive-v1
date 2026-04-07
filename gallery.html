@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- viewport tag makes the page mobile-friendly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- unique meta description for the gallery page -->
+    <meta name="description" content="RetroRevive Gallery – See our console restoration masterpieces including GameBoy, Nintendo 64, PS1, and Sega Genesis.">
+    <title>RetroRevive | Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- same header and hamburger toggle on every page -->
+    <header>
+        <div class="logo">
+            <h1>Retro<span>Revive</span></h1>
+        </div>
+        <div class="menu-toggle" id="mobile-menu" role="button" aria-label="Toggle navigation menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <!-- class="active" highlights the current page in the nav -->
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- branded intro banner shared across inner pages -->
+        <section class="page-intro">
+            <h2>Our Restoration <span class="accent">Masterpieces</span></h2>
+            <p>Witness the transformation! Each console has been carefully restored to its former glory.</p>
+        </section>
+
+        <!-- CSS Grid container for the gallery cards -->
+        <!-- <figure> is the right element for images with captions -->
+        <div class="gallery-grid">
+
+            <!-- each figure has an img with a descriptive alt text; the overlay caption slides in on hover via CSS -->
+            <figure class="gallery-item">
+                <img src="img/gameboy.png" alt="A perfectly restored original GameBoy with retrobrighted shell" class="gallery-image">
+                <div class="gallery-overlay">
+                    <figcaption>Original GameBoy – Retrobrighted and recapped.</figcaption>
+                </div>
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="img/n64.png" alt="A clean charcoal Nintendo 64 console with HDMI mod" class="gallery-image">
+                <div class="gallery-overlay">
+                    <figcaption>Nintendo 64 – Cleaned, calibrated, and HDMI modded.</figcaption>
+                </div>
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="img/ps1.png" alt="A classic PlayStation 1 with a new laser assembly installed" class="gallery-image">
+                <div class="gallery-overlay">
+                    <figcaption>PlayStation 1 – New laser assembly installed.</figcaption>
+                </div>
+            </figure>
+
+            <figure class="gallery-item">
+                <img src="img/genesis.png" alt="A pristine Sega Genesis console recapped for clear audio" class="gallery-image">
+                <div class="gallery-overlay">
+                    <figcaption>Sega Genesis – Recapped for crystal clear audio.</figcaption>
+                </div>
+            </figure>
+
+        </div>
+
+        <!-- aside with external links; target="_blank" + rel="noopener" for safe external links -->
+        <aside class="gallery-resources">
+            <section class="page-intro" style="border-top: 3px solid var(--red);">
+                <h2>Want to Learn <span class="accent">More?</span></h2>
+                <p>Explore these trusted community resources on retro console restoration and modification.</p>
+            </section>
+            <ul class="resource-links">
+                <li>
+                    <a href="https://www.retrorgb.com/" target="_blank" rel="noopener">&#127758; RetroRGB</a>
+                    – Video output and modding guides
+                </li>
+                <li>
+                    <a href="https://retrogamecorps.com/" target="_blank" rel="noopener">&#127918; Retro Game Corps</a>
+                    – In-depth console mod tutorials
+                </li>
+                <li>
+                    <a href="https://www.ifixit.com/" target="_blank" rel="noopener">&#128295; iFixit</a>
+                    – Repair guides for hundreds of retro devices
+                </li>
+                <li>
+                    <a href="https://en.wikipedia.org/wiki/Video_game_preservation" target="_blank" rel="noopener">&#128218; Wikipedia – Game Preservation</a>
+                    – The importance of keeping retro hardware alive
+                </li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 RetroRevive. Built for SergioSanchez Dev. |
+            <a href="https://www.retrorgb.com/" target="_blank" rel="noopener">RetroRGB</a> |
+            <a href="https://retrogamecorps.com/" target="_blank" rel="noopener">Retro Game Corps</a>
+        </p>
+    </footer>
+    <script src="js/validation.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- viewport tag ensures the page works on all screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- unique meta description for this page -->
+    <meta name="description" content="RetroRevive Contact – Submit a repair request for your classic retro console and get an expert diagnostics plan.">
+    <title>RetroRevive | Contact Us</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- consistent header across all pages -->
+    <header>
+        <div class="logo">
+            <h1>Retro<span>Revive</span></h1>
+        </div>
+        <!-- hamburger toggle; JS in validation.js adds/removes the "active" class on the nav list -->
+        <div class="menu-toggle" id="mobile-menu" role="button" aria-label="Toggle navigation menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <!-- class="active" highlights Contact Us as the current page -->
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- main wraps the unique content of this page -->
+    <main>
+
+        <!-- branded banner shared across inner pages -->
+        <section class="page-intro">
+            <h2>Start Your Console's <span class="accent">Journey</span></h2>
+            <p>Tell us what classic console needs our expert touch. We will get back to you with a diagnostics plan.</p>
+        </section>
+
+        <!-- <section> used (not div) because the form is a distinct, titled content block -->
+        <section class="contact-form-section">
+
+            <!-- <address> is the semantic element for the site owner's contact info -->
+            <address class="contact-address">
+                <p>&#128205; <strong>RetroRevive Workshop</strong> &mdash; Dublin, Ireland</p>
+                <p>&#128231; <a href="mailto:hello@retrorevive.ie">hello@retrorevive.ie</a></p>
+                <p>&#128222; <a href="tel:+35301234567">+353 01 234 567</a></p>
+                <!-- external link to Google Maps -->
+                <p>&#128506; <a href="https://maps.google.com/?q=Dublin,Ireland" target="_blank" rel="noopener">View us on Google Maps</a></p>
+            </address>
+
+            <!-- Google Maps embed pinned to eircode D02HK35 -->
+            <figure class="map-embed">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2382.0!2d-6.2603!3d53.3441!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x48670e9b9d1e1a4f%3A0x1!2sD02+HK35%2C+Dublin%2C+Ireland!5e0!3m2!1sen!2sie!4v1"
+                    width="100%"
+                    height="300"
+                    style="border:0;"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="RetroRevive Workshop location – D02 HK35, Dublin">
+                </iframe>
+                <figcaption>RetroRevive Workshop &mdash; D02 HK35, Dublin, Ireland</figcaption>
+            </figure>
+
+            <!-- id="consoleForm" is used by validation.js to attach the submit listener -->
+            <!-- no action attribute — event.preventDefault() keeps everything client-side -->
+            <form id="consoleForm" class="contact-form" novalidate>
+
+                <!-- .form-group stacks label above input; <label for="id"> links them for accessibility -->
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <!-- id="fullName" is referenced by validation.js — DO NOT CHANGE -->
+                    <input type="text" id="fullName" name="fullName" placeholder="John Doe" required autocomplete="name">
+                    <!-- hidden by default; validation.js shows it with an error message on failure -->
+                    <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number (9–10 digits)</label>
+                    <!-- id="phone" is referenced by validation.js — DO NOT CHANGE -->
+                    <input type="tel" id="phone" name="phone" placeholder="0123456789" required autocomplete="tel">
+                    <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <!-- id="email" is referenced by validation.js — DO NOT CHANGE -->
+                    <!-- type="email" shows the @ key on mobile keyboards -->
+                    <input type="email" id="email" name="email" placeholder="john.doe@email.com" required autocomplete="email">
+                    <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="consoleType">Console Model &amp; Issue Description</label>
+                    <!-- id="consoleType" is referenced by validation.js — DO NOT CHANGE -->
+                    <!-- <textarea> used instead of <input> because the description can be long -->
+                    <textarea id="consoleType" name="consoleType" rows="5" placeholder="e.g., SNES (PAL) – Not reading cartridges" required></textarea>
+                    <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <!-- type="submit" triggers the form's submit event, caught by validation.js -->
+                <button type="submit" class="btn-submit">&#128295; Request Diagnostic</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- footer landmark with secondary links -->
+    <footer>
+        <p>&copy; 2026 RetroRevive. Built for SergioSanchez Dev. |
+            <a href="https://www.ifixit.com/" target="_blank" rel="noopener">iFixit Repair Guides</a> |
+            <a href="https://retrogamecorps.com/" target="_blank" rel="noopener">Retro Game Corps</a>
+        </p>
+    </footer>
+
+    <!-- success modal outside <main> because it's a page-level overlay -->
+    <!-- id="successModal" is used by validation.js to show/hide it -->
+    <div id="successModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-content">
+            <h3 id="modalTitle">&#9989; Success!</h3>
+            <p>Your repair request has been submitted. We will be in touch within 24 hours with your diagnostics plan.</p>
+            <!-- id="closeModal" is used by validation.js to close the modal -->
+            <button id="closeModal" class="btn-submit">Close</button>
+        </div>
+    </div>
+
+    <!-- script at end of body so the full DOM is ready before JS runs -->
+    <script src="js/validation.js"></script>
+
+</body>
+</html>
